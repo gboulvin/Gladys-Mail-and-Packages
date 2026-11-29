@@ -36,6 +36,8 @@ integration.
    (`orders@shop.example`) or domains (`shop.example`).
 5. Save, then click **Test the connection**: the message under the button says
    how many emails of the period are readable.
+   **Scan the mailbox now** reads it at once, without waiting for the next
+   scan.
 6. Open the **Discovery** tab and add the devices you want.
 
 ### Server settings by provider

@@ -10,6 +10,15 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Fixed
+
+- Carrier names, language names and "STARTTLS" had no French, German or
+  Spanish label in the carrier lists of the configuration, of the scene
+  triggers and actions, and of the widget settings.
+- The German and Spanish documentation is now complete, like the English and
+  French ones, and the four of them describe the "Scan the mailbox now"
+  button.
+
 ## [1.0.2] - 2026-11-15
 
 ### Fixed

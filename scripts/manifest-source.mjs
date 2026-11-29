@@ -25,7 +25,11 @@ import {
 const REPO = 'https://github.com/gboulvin/Gladys-Mail-and-Packages';
 const RAW = 'https://raw.githubusercontent.com/gboulvin/Gladys-Mail-and-Packages/main';
 
-// Brand names read the same in every language, except the catch-all entry.
+// The same text in every language: Gladys shows a label in the language of
+// the user and has no fallback to English, so a brand name or a native
+// language name is still written once per language.
+const everywhere = (text) => ({ en: text, fr: text, de: text, es: text });
+
 const carrierLabel = (carrier) =>
   carrier.key === 'other'
     ? {
@@ -34,7 +38,7 @@ const carrierLabel = (carrier) =>
         de: 'Andere Absender (eigene Liste)',
         es: 'Otros remitentes (lista personalizada)',
       }
-    : { en: carrier.name };
+    : everywhere(carrier.name);
 
 const carrierOptions = () =>
   CARRIERS.map((carrier) => ({ value: carrier.key, label: carrierLabel(carrier) }));
@@ -144,7 +148,7 @@ const configSchema = [
           es: 'TLS (recomendado)',
         },
       },
-      { value: 'starttls', label: { en: 'STARTTLS' } },
+      { value: 'starttls', label: everywhere('STARTTLS') },
     ],
   },
   {
@@ -299,10 +303,10 @@ const configSchema = [
     required: false,
     default: DEFAULT_CONFIG.language,
     options: [
-      { value: 'en', label: { en: 'English' } },
-      { value: 'fr', label: { en: 'Français' } },
-      { value: 'de', label: { en: 'Deutsch' } },
-      { value: 'es', label: { en: 'Español' } },
+      { value: 'en', label: everywhere('English') },
+      { value: 'fr', label: everywhere('Français') },
+      { value: 'de', label: everywhere('Deutsch') },
+      { value: 'es', label: everywhere('Español') },
     ],
   },
   {
