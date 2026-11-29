@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.0.3] - 2026-11-29
+
 ### Fixed
 
 - Carrier names, language names and "STARTTLS" had no French, German or
@@ -53,6 +55,7 @@ the notes of the version's GitHub Release.
 - "Test the connection" and "Scan the mailbox now" buttons.
 - English, French, German and Spanish texts and documentation.
 
-[Unreleased]: https://github.com/gboulvin/Gladys-Mail-and-Packages/compare/v1.0.2...HEAD
+[Unreleased]: https://github.com/gboulvin/Gladys-Mail-and-Packages/compare/v1.0.3...HEAD
+[1.0.3]: https://github.com/gboulvin/Gladys-Mail-and-Packages/compare/v1.0.2...v1.0.3
 [1.0.2]: https://github.com/gboulvin/Gladys-Mail-and-Packages/compare/v1.0.1...v1.0.2
 [1.0.1]: https://github.com/gboulvin/Gladys-Mail-and-Packages/releases/tag/v1.0.1
