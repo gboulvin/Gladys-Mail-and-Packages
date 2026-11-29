@@ -39,6 +39,8 @@ Elle s'inspire de l'intégration Home Assistant
    (`commandes@boutique.example`) ou de domaines (`boutique.example`).
 5. Enregistrez, puis cliquez sur **Tester la connexion** : le message sous le
    bouton indique combien d'e-mails de la période sont lisibles.
+   **Analyser la boîte maintenant** la lit tout de suite, sans attendre
+   l'analyse suivante.
 6. Ouvrez l'onglet **Découverte** et ajoutez les appareils souhaités.
 
 ### Paramètres par fournisseur

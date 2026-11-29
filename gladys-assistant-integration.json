@@ -108,7 +108,10 @@
             "es": "TLS (recomendado)"
           }
         },
-        { "value": "starttls", "label": { "en": "STARTTLS" } }
+        {
+          "value": "starttls",
+          "label": { "en": "STARTTLS", "fr": "STARTTLS", "de": "STARTTLS", "es": "STARTTLS" }
+        }
       ]
     },
     {
@@ -231,42 +234,200 @@
         "other"
       ],
       "options": [
-        { "value": "amazon", "label": { "en": "Amazon" } },
-        { "value": "ups", "label": { "en": "UPS" } },
-        { "value": "fedex", "label": { "en": "FedEx" } },
-        { "value": "usps", "label": { "en": "USPS" } },
-        { "value": "dhl", "label": { "en": "DHL" } },
-        { "value": "dpd", "label": { "en": "DPD" } },
-        { "value": "gls", "label": { "en": "GLS" } },
-        { "value": "tnt", "label": { "en": "TNT" } },
-        { "value": "colissimo", "label": { "en": "Colissimo / La Poste" } },
-        { "value": "chronopost", "label": { "en": "Chronopost" } },
-        { "value": "mondial_relay", "label": { "en": "Mondial Relay" } },
-        { "value": "relais_colis", "label": { "en": "Relais Colis" } },
-        { "value": "colis_prive", "label": { "en": "Colis Privé" } },
-        { "value": "bpost", "label": { "en": "bpost" } },
-        { "value": "postnl", "label": { "en": "PostNL" } },
-        { "value": "swiss_post", "label": { "en": "Swiss Post" } },
-        { "value": "hermes", "label": { "en": "Hermes" } },
-        { "value": "post_at", "label": { "en": "Österreichische Post" } },
-        { "value": "royal_mail", "label": { "en": "Royal Mail" } },
-        { "value": "evri", "label": { "en": "Evri" } },
-        { "value": "correos", "label": { "en": "Correos" } },
-        { "value": "correos_express", "label": { "en": "Correos Express" } },
-        { "value": "seur", "label": { "en": "SEUR" } },
-        { "value": "mrw", "label": { "en": "MRW" } },
-        { "value": "brt", "label": { "en": "BRT" } },
-        { "value": "poste_italiane", "label": { "en": "Poste Italiane" } },
-        { "value": "inpost", "label": { "en": "InPost" } },
-        { "value": "poczta_polska", "label": { "en": "Poczta Polska" } },
-        { "value": "postnord", "label": { "en": "PostNord" } },
-        { "value": "canada_post", "label": { "en": "Canada Post" } },
-        { "value": "purolator", "label": { "en": "Purolator" } },
-        { "value": "intelcom", "label": { "en": "Intelcom / Dragonfly" } },
-        { "value": "ontrac", "label": { "en": "OnTrac / LaserShip" } },
-        { "value": "auspost", "label": { "en": "Australia Post" } },
-        { "value": "aliexpress", "label": { "en": "AliExpress / Cainiao" } },
-        { "value": "vinted", "label": { "en": "Vinted" } },
+        {
+          "value": "amazon",
+          "label": { "en": "Amazon", "fr": "Amazon", "de": "Amazon", "es": "Amazon" }
+        },
+        { "value": "ups", "label": { "en": "UPS", "fr": "UPS", "de": "UPS", "es": "UPS" } },
+        {
+          "value": "fedex",
+          "label": { "en": "FedEx", "fr": "FedEx", "de": "FedEx", "es": "FedEx" }
+        },
+        { "value": "usps", "label": { "en": "USPS", "fr": "USPS", "de": "USPS", "es": "USPS" } },
+        { "value": "dhl", "label": { "en": "DHL", "fr": "DHL", "de": "DHL", "es": "DHL" } },
+        { "value": "dpd", "label": { "en": "DPD", "fr": "DPD", "de": "DPD", "es": "DPD" } },
+        { "value": "gls", "label": { "en": "GLS", "fr": "GLS", "de": "GLS", "es": "GLS" } },
+        { "value": "tnt", "label": { "en": "TNT", "fr": "TNT", "de": "TNT", "es": "TNT" } },
+        {
+          "value": "colissimo",
+          "label": {
+            "en": "Colissimo / La Poste",
+            "fr": "Colissimo / La Poste",
+            "de": "Colissimo / La Poste",
+            "es": "Colissimo / La Poste"
+          }
+        },
+        {
+          "value": "chronopost",
+          "label": {
+            "en": "Chronopost",
+            "fr": "Chronopost",
+            "de": "Chronopost",
+            "es": "Chronopost"
+          }
+        },
+        {
+          "value": "mondial_relay",
+          "label": {
+            "en": "Mondial Relay",
+            "fr": "Mondial Relay",
+            "de": "Mondial Relay",
+            "es": "Mondial Relay"
+          }
+        },
+        {
+          "value": "relais_colis",
+          "label": {
+            "en": "Relais Colis",
+            "fr": "Relais Colis",
+            "de": "Relais Colis",
+            "es": "Relais Colis"
+          }
+        },
+        {
+          "value": "colis_prive",
+          "label": {
+            "en": "Colis Privé",
+            "fr": "Colis Privé",
+            "de": "Colis Privé",
+            "es": "Colis Privé"
+          }
+        },
+        {
+          "value": "bpost",
+          "label": { "en": "bpost", "fr": "bpost", "de": "bpost", "es": "bpost" }
+        },
+        {
+          "value": "postnl",
+          "label": { "en": "PostNL", "fr": "PostNL", "de": "PostNL", "es": "PostNL" }
+        },
+        {
+          "value": "swiss_post",
+          "label": {
+            "en": "Swiss Post",
+            "fr": "Swiss Post",
+            "de": "Swiss Post",
+            "es": "Swiss Post"
+          }
+        },
+        {
+          "value": "hermes",
+          "label": { "en": "Hermes", "fr": "Hermes", "de": "Hermes", "es": "Hermes" }
+        },
+        {
+          "value": "post_at",
+          "label": {
+            "en": "Österreichische Post",
+            "fr": "Österreichische Post",
+            "de": "Österreichische Post",
+            "es": "Österreichische Post"
+          }
+        },
+        {
+          "value": "royal_mail",
+          "label": {
+            "en": "Royal Mail",
+            "fr": "Royal Mail",
+            "de": "Royal Mail",
+            "es": "Royal Mail"
+          }
+        },
+        { "value": "evri", "label": { "en": "Evri", "fr": "Evri", "de": "Evri", "es": "Evri" } },
+        {
+          "value": "correos",
+          "label": { "en": "Correos", "fr": "Correos", "de": "Correos", "es": "Correos" }
+        },
+        {
+          "value": "correos_express",
+          "label": {
+            "en": "Correos Express",
+            "fr": "Correos Express",
+            "de": "Correos Express",
+            "es": "Correos Express"
+          }
+        },
+        { "value": "seur", "label": { "en": "SEUR", "fr": "SEUR", "de": "SEUR", "es": "SEUR" } },
+        { "value": "mrw", "label": { "en": "MRW", "fr": "MRW", "de": "MRW", "es": "MRW" } },
+        { "value": "brt", "label": { "en": "BRT", "fr": "BRT", "de": "BRT", "es": "BRT" } },
+        {
+          "value": "poste_italiane",
+          "label": {
+            "en": "Poste Italiane",
+            "fr": "Poste Italiane",
+            "de": "Poste Italiane",
+            "es": "Poste Italiane"
+          }
+        },
+        {
+          "value": "inpost",
+          "label": { "en": "InPost", "fr": "InPost", "de": "InPost", "es": "InPost" }
+        },
+        {
+          "value": "poczta_polska",
+          "label": {
+            "en": "Poczta Polska",
+            "fr": "Poczta Polska",
+            "de": "Poczta Polska",
+            "es": "Poczta Polska"
+          }
+        },
+        {
+          "value": "postnord",
+          "label": { "en": "PostNord", "fr": "PostNord", "de": "PostNord", "es": "PostNord" }
+        },
+        {
+          "value": "canada_post",
+          "label": {
+            "en": "Canada Post",
+            "fr": "Canada Post",
+            "de": "Canada Post",
+            "es": "Canada Post"
+          }
+        },
+        {
+          "value": "purolator",
+          "label": { "en": "Purolator", "fr": "Purolator", "de": "Purolator", "es": "Purolator" }
+        },
+        {
+          "value": "intelcom",
+          "label": {
+            "en": "Intelcom / Dragonfly",
+            "fr": "Intelcom / Dragonfly",
+            "de": "Intelcom / Dragonfly",
+            "es": "Intelcom / Dragonfly"
+          }
+        },
+        {
+          "value": "ontrac",
+          "label": {
+            "en": "OnTrac / LaserShip",
+            "fr": "OnTrac / LaserShip",
+            "de": "OnTrac / LaserShip",
+            "es": "OnTrac / LaserShip"
+          }
+        },
+        {
+          "value": "auspost",
+          "label": {
+            "en": "Australia Post",
+            "fr": "Australia Post",
+            "de": "Australia Post",
+            "es": "Australia Post"
+          }
+        },
+        {
+          "value": "aliexpress",
+          "label": {
+            "en": "AliExpress / Cainiao",
+            "fr": "AliExpress / Cainiao",
+            "de": "AliExpress / Cainiao",
+            "es": "AliExpress / Cainiao"
+          }
+        },
+        {
+          "value": "vinted",
+          "label": { "en": "Vinted", "fr": "Vinted", "de": "Vinted", "es": "Vinted" }
+        },
         {
           "value": "other",
           "label": {
@@ -352,10 +513,22 @@
       "required": false,
       "default": "en",
       "options": [
-        { "value": "en", "label": { "en": "English" } },
-        { "value": "fr", "label": { "en": "Français" } },
-        { "value": "de", "label": { "en": "Deutsch" } },
-        { "value": "es", "label": { "en": "Español" } }
+        {
+          "value": "en",
+          "label": { "en": "English", "fr": "English", "de": "English", "es": "English" }
+        },
+        {
+          "value": "fr",
+          "label": { "en": "Français", "fr": "Français", "de": "Français", "es": "Français" }
+        },
+        {
+          "value": "de",
+          "label": { "en": "Deutsch", "fr": "Deutsch", "de": "Deutsch", "es": "Deutsch" }
+        },
+        {
+          "value": "es",
+          "label": { "en": "Español", "fr": "Español", "de": "Español", "es": "Español" }
+        }
       ]
     },
     {
@@ -430,42 +603,214 @@
             "es": "Transportistas (todos si vacío)"
           },
           "options": [
-            { "value": "amazon", "label": { "en": "Amazon" } },
-            { "value": "ups", "label": { "en": "UPS" } },
-            { "value": "fedex", "label": { "en": "FedEx" } },
-            { "value": "usps", "label": { "en": "USPS" } },
-            { "value": "dhl", "label": { "en": "DHL" } },
-            { "value": "dpd", "label": { "en": "DPD" } },
-            { "value": "gls", "label": { "en": "GLS" } },
-            { "value": "tnt", "label": { "en": "TNT" } },
-            { "value": "colissimo", "label": { "en": "Colissimo / La Poste" } },
-            { "value": "chronopost", "label": { "en": "Chronopost" } },
-            { "value": "mondial_relay", "label": { "en": "Mondial Relay" } },
-            { "value": "relais_colis", "label": { "en": "Relais Colis" } },
-            { "value": "colis_prive", "label": { "en": "Colis Privé" } },
-            { "value": "bpost", "label": { "en": "bpost" } },
-            { "value": "postnl", "label": { "en": "PostNL" } },
-            { "value": "swiss_post", "label": { "en": "Swiss Post" } },
-            { "value": "hermes", "label": { "en": "Hermes" } },
-            { "value": "post_at", "label": { "en": "Österreichische Post" } },
-            { "value": "royal_mail", "label": { "en": "Royal Mail" } },
-            { "value": "evri", "label": { "en": "Evri" } },
-            { "value": "correos", "label": { "en": "Correos" } },
-            { "value": "correos_express", "label": { "en": "Correos Express" } },
-            { "value": "seur", "label": { "en": "SEUR" } },
-            { "value": "mrw", "label": { "en": "MRW" } },
-            { "value": "brt", "label": { "en": "BRT" } },
-            { "value": "poste_italiane", "label": { "en": "Poste Italiane" } },
-            { "value": "inpost", "label": { "en": "InPost" } },
-            { "value": "poczta_polska", "label": { "en": "Poczta Polska" } },
-            { "value": "postnord", "label": { "en": "PostNord" } },
-            { "value": "canada_post", "label": { "en": "Canada Post" } },
-            { "value": "purolator", "label": { "en": "Purolator" } },
-            { "value": "intelcom", "label": { "en": "Intelcom / Dragonfly" } },
-            { "value": "ontrac", "label": { "en": "OnTrac / LaserShip" } },
-            { "value": "auspost", "label": { "en": "Australia Post" } },
-            { "value": "aliexpress", "label": { "en": "AliExpress / Cainiao" } },
-            { "value": "vinted", "label": { "en": "Vinted" } },
+            {
+              "value": "amazon",
+              "label": { "en": "Amazon", "fr": "Amazon", "de": "Amazon", "es": "Amazon" }
+            },
+            { "value": "ups", "label": { "en": "UPS", "fr": "UPS", "de": "UPS", "es": "UPS" } },
+            {
+              "value": "fedex",
+              "label": { "en": "FedEx", "fr": "FedEx", "de": "FedEx", "es": "FedEx" }
+            },
+            {
+              "value": "usps",
+              "label": { "en": "USPS", "fr": "USPS", "de": "USPS", "es": "USPS" }
+            },
+            { "value": "dhl", "label": { "en": "DHL", "fr": "DHL", "de": "DHL", "es": "DHL" } },
+            { "value": "dpd", "label": { "en": "DPD", "fr": "DPD", "de": "DPD", "es": "DPD" } },
+            { "value": "gls", "label": { "en": "GLS", "fr": "GLS", "de": "GLS", "es": "GLS" } },
+            { "value": "tnt", "label": { "en": "TNT", "fr": "TNT", "de": "TNT", "es": "TNT" } },
+            {
+              "value": "colissimo",
+              "label": {
+                "en": "Colissimo / La Poste",
+                "fr": "Colissimo / La Poste",
+                "de": "Colissimo / La Poste",
+                "es": "Colissimo / La Poste"
+              }
+            },
+            {
+              "value": "chronopost",
+              "label": {
+                "en": "Chronopost",
+                "fr": "Chronopost",
+                "de": "Chronopost",
+                "es": "Chronopost"
+              }
+            },
+            {
+              "value": "mondial_relay",
+              "label": {
+                "en": "Mondial Relay",
+                "fr": "Mondial Relay",
+                "de": "Mondial Relay",
+                "es": "Mondial Relay"
+              }
+            },
+            {
+              "value": "relais_colis",
+              "label": {
+                "en": "Relais Colis",
+                "fr": "Relais Colis",
+                "de": "Relais Colis",
+                "es": "Relais Colis"
+              }
+            },
+            {
+              "value": "colis_prive",
+              "label": {
+                "en": "Colis Privé",
+                "fr": "Colis Privé",
+                "de": "Colis Privé",
+                "es": "Colis Privé"
+              }
+            },
+            {
+              "value": "bpost",
+              "label": { "en": "bpost", "fr": "bpost", "de": "bpost", "es": "bpost" }
+            },
+            {
+              "value": "postnl",
+              "label": { "en": "PostNL", "fr": "PostNL", "de": "PostNL", "es": "PostNL" }
+            },
+            {
+              "value": "swiss_post",
+              "label": {
+                "en": "Swiss Post",
+                "fr": "Swiss Post",
+                "de": "Swiss Post",
+                "es": "Swiss Post"
+              }
+            },
+            {
+              "value": "hermes",
+              "label": { "en": "Hermes", "fr": "Hermes", "de": "Hermes", "es": "Hermes" }
+            },
+            {
+              "value": "post_at",
+              "label": {
+                "en": "Österreichische Post",
+                "fr": "Österreichische Post",
+                "de": "Österreichische Post",
+                "es": "Österreichische Post"
+              }
+            },
+            {
+              "value": "royal_mail",
+              "label": {
+                "en": "Royal Mail",
+                "fr": "Royal Mail",
+                "de": "Royal Mail",
+                "es": "Royal Mail"
+              }
+            },
+            {
+              "value": "evri",
+              "label": { "en": "Evri", "fr": "Evri", "de": "Evri", "es": "Evri" }
+            },
+            {
+              "value": "correos",
+              "label": { "en": "Correos", "fr": "Correos", "de": "Correos", "es": "Correos" }
+            },
+            {
+              "value": "correos_express",
+              "label": {
+                "en": "Correos Express",
+                "fr": "Correos Express",
+                "de": "Correos Express",
+                "es": "Correos Express"
+              }
+            },
+            {
+              "value": "seur",
+              "label": { "en": "SEUR", "fr": "SEUR", "de": "SEUR", "es": "SEUR" }
+            },
+            { "value": "mrw", "label": { "en": "MRW", "fr": "MRW", "de": "MRW", "es": "MRW" } },
+            { "value": "brt", "label": { "en": "BRT", "fr": "BRT", "de": "BRT", "es": "BRT" } },
+            {
+              "value": "poste_italiane",
+              "label": {
+                "en": "Poste Italiane",
+                "fr": "Poste Italiane",
+                "de": "Poste Italiane",
+                "es": "Poste Italiane"
+              }
+            },
+            {
+              "value": "inpost",
+              "label": { "en": "InPost", "fr": "InPost", "de": "InPost", "es": "InPost" }
+            },
+            {
+              "value": "poczta_polska",
+              "label": {
+                "en": "Poczta Polska",
+                "fr": "Poczta Polska",
+                "de": "Poczta Polska",
+                "es": "Poczta Polska"
+              }
+            },
+            {
+              "value": "postnord",
+              "label": { "en": "PostNord", "fr": "PostNord", "de": "PostNord", "es": "PostNord" }
+            },
+            {
+              "value": "canada_post",
+              "label": {
+                "en": "Canada Post",
+                "fr": "Canada Post",
+                "de": "Canada Post",
+                "es": "Canada Post"
+              }
+            },
+            {
+              "value": "purolator",
+              "label": {
+                "en": "Purolator",
+                "fr": "Purolator",
+                "de": "Purolator",
+                "es": "Purolator"
+              }
+            },
+            {
+              "value": "intelcom",
+              "label": {
+                "en": "Intelcom / Dragonfly",
+                "fr": "Intelcom / Dragonfly",
+                "de": "Intelcom / Dragonfly",
+                "es": "Intelcom / Dragonfly"
+              }
+            },
+            {
+              "value": "ontrac",
+              "label": {
+                "en": "OnTrac / LaserShip",
+                "fr": "OnTrac / LaserShip",
+                "de": "OnTrac / LaserShip",
+                "es": "OnTrac / LaserShip"
+              }
+            },
+            {
+              "value": "auspost",
+              "label": {
+                "en": "Australia Post",
+                "fr": "Australia Post",
+                "de": "Australia Post",
+                "es": "Australia Post"
+              }
+            },
+            {
+              "value": "aliexpress",
+              "label": {
+                "en": "AliExpress / Cainiao",
+                "fr": "AliExpress / Cainiao",
+                "de": "AliExpress / Cainiao",
+                "es": "AliExpress / Cainiao"
+              }
+            },
+            {
+              "value": "vinted",
+              "label": { "en": "Vinted", "fr": "Vinted", "de": "Vinted", "es": "Vinted" }
+            },
             {
               "value": "other",
               "label": {
@@ -566,42 +911,214 @@
             "es": "Transportistas (todos si vacío)"
           },
           "options": [
-            { "value": "amazon", "label": { "en": "Amazon" } },
-            { "value": "ups", "label": { "en": "UPS" } },
-            { "value": "fedex", "label": { "en": "FedEx" } },
-            { "value": "usps", "label": { "en": "USPS" } },
-            { "value": "dhl", "label": { "en": "DHL" } },
-            { "value": "dpd", "label": { "en": "DPD" } },
-            { "value": "gls", "label": { "en": "GLS" } },
-            { "value": "tnt", "label": { "en": "TNT" } },
-            { "value": "colissimo", "label": { "en": "Colissimo / La Poste" } },
-            { "value": "chronopost", "label": { "en": "Chronopost" } },
-            { "value": "mondial_relay", "label": { "en": "Mondial Relay" } },
-            { "value": "relais_colis", "label": { "en": "Relais Colis" } },
-            { "value": "colis_prive", "label": { "en": "Colis Privé" } },
-            { "value": "bpost", "label": { "en": "bpost" } },
-            { "value": "postnl", "label": { "en": "PostNL" } },
-            { "value": "swiss_post", "label": { "en": "Swiss Post" } },
-            { "value": "hermes", "label": { "en": "Hermes" } },
-            { "value": "post_at", "label": { "en": "Österreichische Post" } },
-            { "value": "royal_mail", "label": { "en": "Royal Mail" } },
-            { "value": "evri", "label": { "en": "Evri" } },
-            { "value": "correos", "label": { "en": "Correos" } },
-            { "value": "correos_express", "label": { "en": "Correos Express" } },
-            { "value": "seur", "label": { "en": "SEUR" } },
-            { "value": "mrw", "label": { "en": "MRW" } },
-            { "value": "brt", "label": { "en": "BRT" } },
-            { "value": "poste_italiane", "label": { "en": "Poste Italiane" } },
-            { "value": "inpost", "label": { "en": "InPost" } },
-            { "value": "poczta_polska", "label": { "en": "Poczta Polska" } },
-            { "value": "postnord", "label": { "en": "PostNord" } },
-            { "value": "canada_post", "label": { "en": "Canada Post" } },
-            { "value": "purolator", "label": { "en": "Purolator" } },
-            { "value": "intelcom", "label": { "en": "Intelcom / Dragonfly" } },
-            { "value": "ontrac", "label": { "en": "OnTrac / LaserShip" } },
-            { "value": "auspost", "label": { "en": "Australia Post" } },
-            { "value": "aliexpress", "label": { "en": "AliExpress / Cainiao" } },
-            { "value": "vinted", "label": { "en": "Vinted" } },
+            {
+              "value": "amazon",
+              "label": { "en": "Amazon", "fr": "Amazon", "de": "Amazon", "es": "Amazon" }
+            },
+            { "value": "ups", "label": { "en": "UPS", "fr": "UPS", "de": "UPS", "es": "UPS" } },
+            {
+              "value": "fedex",
+              "label": { "en": "FedEx", "fr": "FedEx", "de": "FedEx", "es": "FedEx" }
+            },
+            {
+              "value": "usps",
+              "label": { "en": "USPS", "fr": "USPS", "de": "USPS", "es": "USPS" }
+            },
+            { "value": "dhl", "label": { "en": "DHL", "fr": "DHL", "de": "DHL", "es": "DHL" } },
+            { "value": "dpd", "label": { "en": "DPD", "fr": "DPD", "de": "DPD", "es": "DPD" } },
+            { "value": "gls", "label": { "en": "GLS", "fr": "GLS", "de": "GLS", "es": "GLS" } },
+            { "value": "tnt", "label": { "en": "TNT", "fr": "TNT", "de": "TNT", "es": "TNT" } },
+            {
+              "value": "colissimo",
+              "label": {
+                "en": "Colissimo / La Poste",
+                "fr": "Colissimo / La Poste",
+                "de": "Colissimo / La Poste",
+                "es": "Colissimo / La Poste"
+              }
+            },
+            {
+              "value": "chronopost",
+              "label": {
+                "en": "Chronopost",
+                "fr": "Chronopost",
+                "de": "Chronopost",
+                "es": "Chronopost"
+              }
+            },
+            {
+              "value": "mondial_relay",
+              "label": {
+                "en": "Mondial Relay",
+                "fr": "Mondial Relay",
+                "de": "Mondial Relay",
+                "es": "Mondial Relay"
+              }
+            },
+            {
+              "value": "relais_colis",
+              "label": {
+                "en": "Relais Colis",
+                "fr": "Relais Colis",
+                "de": "Relais Colis",
+                "es": "Relais Colis"
+              }
+            },
+            {
+              "value": "colis_prive",
+              "label": {
+                "en": "Colis Privé",
+                "fr": "Colis Privé",
+                "de": "Colis Privé",
+                "es": "Colis Privé"
+              }
+            },
+            {
+              "value": "bpost",
+              "label": { "en": "bpost", "fr": "bpost", "de": "bpost", "es": "bpost" }
+            },
+            {
+              "value": "postnl",
+              "label": { "en": "PostNL", "fr": "PostNL", "de": "PostNL", "es": "PostNL" }
+            },
+            {
+              "value": "swiss_post",
+              "label": {
+                "en": "Swiss Post",
+                "fr": "Swiss Post",
+                "de": "Swiss Post",
+                "es": "Swiss Post"
+              }
+            },
+            {
+              "value": "hermes",
+              "label": { "en": "Hermes", "fr": "Hermes", "de": "Hermes", "es": "Hermes" }
+            },
+            {
+              "value": "post_at",
+              "label": {
+                "en": "Österreichische Post",
+                "fr": "Österreichische Post",
+                "de": "Österreichische Post",
+                "es": "Österreichische Post"
+              }
+            },
+            {
+              "value": "royal_mail",
+              "label": {
+                "en": "Royal Mail",
+                "fr": "Royal Mail",
+                "de": "Royal Mail",
+                "es": "Royal Mail"
+              }
+            },
+            {
+              "value": "evri",
+              "label": { "en": "Evri", "fr": "Evri", "de": "Evri", "es": "Evri" }
+            },
+            {
+              "value": "correos",
+              "label": { "en": "Correos", "fr": "Correos", "de": "Correos", "es": "Correos" }
+            },
+            {
+              "value": "correos_express",
+              "label": {
+                "en": "Correos Express",
+                "fr": "Correos Express",
+                "de": "Correos Express",
+                "es": "Correos Express"
+              }
+            },
+            {
+              "value": "seur",
+              "label": { "en": "SEUR", "fr": "SEUR", "de": "SEUR", "es": "SEUR" }
+            },
+            { "value": "mrw", "label": { "en": "MRW", "fr": "MRW", "de": "MRW", "es": "MRW" } },
+            { "value": "brt", "label": { "en": "BRT", "fr": "BRT", "de": "BRT", "es": "BRT" } },
+            {
+              "value": "poste_italiane",
+              "label": {
+                "en": "Poste Italiane",
+                "fr": "Poste Italiane",
+                "de": "Poste Italiane",
+                "es": "Poste Italiane"
+              }
+            },
+            {
+              "value": "inpost",
+              "label": { "en": "InPost", "fr": "InPost", "de": "InPost", "es": "InPost" }
+            },
+            {
+              "value": "poczta_polska",
+              "label": {
+                "en": "Poczta Polska",
+                "fr": "Poczta Polska",
+                "de": "Poczta Polska",
+                "es": "Poczta Polska"
+              }
+            },
+            {
+              "value": "postnord",
+              "label": { "en": "PostNord", "fr": "PostNord", "de": "PostNord", "es": "PostNord" }
+            },
+            {
+              "value": "canada_post",
+              "label": {
+                "en": "Canada Post",
+                "fr": "Canada Post",
+                "de": "Canada Post",
+                "es": "Canada Post"
+              }
+            },
+            {
+              "value": "purolator",
+              "label": {
+                "en": "Purolator",
+                "fr": "Purolator",
+                "de": "Purolator",
+                "es": "Purolator"
+              }
+            },
+            {
+              "value": "intelcom",
+              "label": {
+                "en": "Intelcom / Dragonfly",
+                "fr": "Intelcom / Dragonfly",
+                "de": "Intelcom / Dragonfly",
+                "es": "Intelcom / Dragonfly"
+              }
+            },
+            {
+              "value": "ontrac",
+              "label": {
+                "en": "OnTrac / LaserShip",
+                "fr": "OnTrac / LaserShip",
+                "de": "OnTrac / LaserShip",
+                "es": "OnTrac / LaserShip"
+              }
+            },
+            {
+              "value": "auspost",
+              "label": {
+                "en": "Australia Post",
+                "fr": "Australia Post",
+                "de": "Australia Post",
+                "es": "Australia Post"
+              }
+            },
+            {
+              "value": "aliexpress",
+              "label": {
+                "en": "AliExpress / Cainiao",
+                "fr": "AliExpress / Cainiao",
+                "de": "AliExpress / Cainiao",
+                "es": "AliExpress / Cainiao"
+              }
+            },
+            {
+              "value": "vinted",
+              "label": { "en": "Vinted", "fr": "Vinted", "de": "Vinted", "es": "Vinted" }
+            },
             {
               "value": "other",
               "label": {
@@ -702,42 +1219,214 @@
             "es": "Transportistas (todos si vacío)"
           },
           "options": [
-            { "value": "amazon", "label": { "en": "Amazon" } },
-            { "value": "ups", "label": { "en": "UPS" } },
-            { "value": "fedex", "label": { "en": "FedEx" } },
-            { "value": "usps", "label": { "en": "USPS" } },
-            { "value": "dhl", "label": { "en": "DHL" } },
-            { "value": "dpd", "label": { "en": "DPD" } },
-            { "value": "gls", "label": { "en": "GLS" } },
-            { "value": "tnt", "label": { "en": "TNT" } },
-            { "value": "colissimo", "label": { "en": "Colissimo / La Poste" } },
-            { "value": "chronopost", "label": { "en": "Chronopost" } },
-            { "value": "mondial_relay", "label": { "en": "Mondial Relay" } },
-            { "value": "relais_colis", "label": { "en": "Relais Colis" } },
-            { "value": "colis_prive", "label": { "en": "Colis Privé" } },
-            { "value": "bpost", "label": { "en": "bpost" } },
-            { "value": "postnl", "label": { "en": "PostNL" } },
-            { "value": "swiss_post", "label": { "en": "Swiss Post" } },
-            { "value": "hermes", "label": { "en": "Hermes" } },
-            { "value": "post_at", "label": { "en": "Österreichische Post" } },
-            { "value": "royal_mail", "label": { "en": "Royal Mail" } },
-            { "value": "evri", "label": { "en": "Evri" } },
-            { "value": "correos", "label": { "en": "Correos" } },
-            { "value": "correos_express", "label": { "en": "Correos Express" } },
-            { "value": "seur", "label": { "en": "SEUR" } },
-            { "value": "mrw", "label": { "en": "MRW" } },
-            { "value": "brt", "label": { "en": "BRT" } },
-            { "value": "poste_italiane", "label": { "en": "Poste Italiane" } },
-            { "value": "inpost", "label": { "en": "InPost" } },
-            { "value": "poczta_polska", "label": { "en": "Poczta Polska" } },
-            { "value": "postnord", "label": { "en": "PostNord" } },
-            { "value": "canada_post", "label": { "en": "Canada Post" } },
-            { "value": "purolator", "label": { "en": "Purolator" } },
-            { "value": "intelcom", "label": { "en": "Intelcom / Dragonfly" } },
-            { "value": "ontrac", "label": { "en": "OnTrac / LaserShip" } },
-            { "value": "auspost", "label": { "en": "Australia Post" } },
-            { "value": "aliexpress", "label": { "en": "AliExpress / Cainiao" } },
-            { "value": "vinted", "label": { "en": "Vinted" } },
+            {
+              "value": "amazon",
+              "label": { "en": "Amazon", "fr": "Amazon", "de": "Amazon", "es": "Amazon" }
+            },
+            { "value": "ups", "label": { "en": "UPS", "fr": "UPS", "de": "UPS", "es": "UPS" } },
+            {
+              "value": "fedex",
+              "label": { "en": "FedEx", "fr": "FedEx", "de": "FedEx", "es": "FedEx" }
+            },
+            {
+              "value": "usps",
+              "label": { "en": "USPS", "fr": "USPS", "de": "USPS", "es": "USPS" }
+            },
+            { "value": "dhl", "label": { "en": "DHL", "fr": "DHL", "de": "DHL", "es": "DHL" } },
+            { "value": "dpd", "label": { "en": "DPD", "fr": "DPD", "de": "DPD", "es": "DPD" } },
+            { "value": "gls", "label": { "en": "GLS", "fr": "GLS", "de": "GLS", "es": "GLS" } },
+            { "value": "tnt", "label": { "en": "TNT", "fr": "TNT", "de": "TNT", "es": "TNT" } },
+            {
+              "value": "colissimo",
+              "label": {
+                "en": "Colissimo / La Poste",
+                "fr": "Colissimo / La Poste",
+                "de": "Colissimo / La Poste",
+                "es": "Colissimo / La Poste"
+              }
+            },
+            {
+              "value": "chronopost",
+              "label": {
+                "en": "Chronopost",
+                "fr": "Chronopost",
+                "de": "Chronopost",
+                "es": "Chronopost"
+              }
+            },
+            {
+              "value": "mondial_relay",
+              "label": {
+                "en": "Mondial Relay",
+                "fr": "Mondial Relay",
+                "de": "Mondial Relay",
+                "es": "Mondial Relay"
+              }
+            },
+            {
+              "value": "relais_colis",
+              "label": {
+                "en": "Relais Colis",
+                "fr": "Relais Colis",
+                "de": "Relais Colis",
+                "es": "Relais Colis"
+              }
+            },
+            {
+              "value": "colis_prive",
+              "label": {
+                "en": "Colis Privé",
+                "fr": "Colis Privé",
+                "de": "Colis Privé",
+                "es": "Colis Privé"
+              }
+            },
+            {
+              "value": "bpost",
+              "label": { "en": "bpost", "fr": "bpost", "de": "bpost", "es": "bpost" }
+            },
+            {
+              "value": "postnl",
+              "label": { "en": "PostNL", "fr": "PostNL", "de": "PostNL", "es": "PostNL" }
+            },
+            {
+              "value": "swiss_post",
+              "label": {
+                "en": "Swiss Post",
+                "fr": "Swiss Post",
+                "de": "Swiss Post",
+                "es": "Swiss Post"
+              }
+            },
+            {
+              "value": "hermes",
+              "label": { "en": "Hermes", "fr": "Hermes", "de": "Hermes", "es": "Hermes" }
+            },
+            {
+              "value": "post_at",
+              "label": {
+                "en": "Österreichische Post",
+                "fr": "Österreichische Post",
+                "de": "Österreichische Post",
+                "es": "Österreichische Post"
+              }
+            },
+            {
+              "value": "royal_mail",
+              "label": {
+                "en": "Royal Mail",
+                "fr": "Royal Mail",
+                "de": "Royal Mail",
+                "es": "Royal Mail"
+              }
+            },
+            {
+              "value": "evri",
+              "label": { "en": "Evri", "fr": "Evri", "de": "Evri", "es": "Evri" }
+            },
+            {
+              "value": "correos",
+              "label": { "en": "Correos", "fr": "Correos", "de": "Correos", "es": "Correos" }
+            },
+            {
+              "value": "correos_express",
+              "label": {
+                "en": "Correos Express",
+                "fr": "Correos Express",
+                "de": "Correos Express",
+                "es": "Correos Express"
+              }
+            },
+            {
+              "value": "seur",
+              "label": { "en": "SEUR", "fr": "SEUR", "de": "SEUR", "es": "SEUR" }
+            },
+            { "value": "mrw", "label": { "en": "MRW", "fr": "MRW", "de": "MRW", "es": "MRW" } },
+            { "value": "brt", "label": { "en": "BRT", "fr": "BRT", "de": "BRT", "es": "BRT" } },
+            {
+              "value": "poste_italiane",
+              "label": {
+                "en": "Poste Italiane",
+                "fr": "Poste Italiane",
+                "de": "Poste Italiane",
+                "es": "Poste Italiane"
+              }
+            },
+            {
+              "value": "inpost",
+              "label": { "en": "InPost", "fr": "InPost", "de": "InPost", "es": "InPost" }
+            },
+            {
+              "value": "poczta_polska",
+              "label": {
+                "en": "Poczta Polska",
+                "fr": "Poczta Polska",
+                "de": "Poczta Polska",
+                "es": "Poczta Polska"
+              }
+            },
+            {
+              "value": "postnord",
+              "label": { "en": "PostNord", "fr": "PostNord", "de": "PostNord", "es": "PostNord" }
+            },
+            {
+              "value": "canada_post",
+              "label": {
+                "en": "Canada Post",
+                "fr": "Canada Post",
+                "de": "Canada Post",
+                "es": "Canada Post"
+              }
+            },
+            {
+              "value": "purolator",
+              "label": {
+                "en": "Purolator",
+                "fr": "Purolator",
+                "de": "Purolator",
+                "es": "Purolator"
+              }
+            },
+            {
+              "value": "intelcom",
+              "label": {
+                "en": "Intelcom / Dragonfly",
+                "fr": "Intelcom / Dragonfly",
+                "de": "Intelcom / Dragonfly",
+                "es": "Intelcom / Dragonfly"
+              }
+            },
+            {
+              "value": "ontrac",
+              "label": {
+                "en": "OnTrac / LaserShip",
+                "fr": "OnTrac / LaserShip",
+                "de": "OnTrac / LaserShip",
+                "es": "OnTrac / LaserShip"
+              }
+            },
+            {
+              "value": "auspost",
+              "label": {
+                "en": "Australia Post",
+                "fr": "Australia Post",
+                "de": "Australia Post",
+                "es": "Australia Post"
+              }
+            },
+            {
+              "value": "aliexpress",
+              "label": {
+                "en": "AliExpress / Cainiao",
+                "fr": "AliExpress / Cainiao",
+                "de": "AliExpress / Cainiao",
+                "es": "AliExpress / Cainiao"
+              }
+            },
+            {
+              "value": "vinted",
+              "label": { "en": "Vinted", "fr": "Vinted", "de": "Vinted", "es": "Vinted" }
+            },
             {
               "value": "other",
               "label": {
@@ -838,42 +1527,214 @@
             "es": "Transportistas (todos si vacío)"
           },
           "options": [
-            { "value": "amazon", "label": { "en": "Amazon" } },
-            { "value": "ups", "label": { "en": "UPS" } },
-            { "value": "fedex", "label": { "en": "FedEx" } },
-            { "value": "usps", "label": { "en": "USPS" } },
-            { "value": "dhl", "label": { "en": "DHL" } },
-            { "value": "dpd", "label": { "en": "DPD" } },
-            { "value": "gls", "label": { "en": "GLS" } },
-            { "value": "tnt", "label": { "en": "TNT" } },
-            { "value": "colissimo", "label": { "en": "Colissimo / La Poste" } },
-            { "value": "chronopost", "label": { "en": "Chronopost" } },
-            { "value": "mondial_relay", "label": { "en": "Mondial Relay" } },
-            { "value": "relais_colis", "label": { "en": "Relais Colis" } },
-            { "value": "colis_prive", "label": { "en": "Colis Privé" } },
-            { "value": "bpost", "label": { "en": "bpost" } },
-            { "value": "postnl", "label": { "en": "PostNL" } },
-            { "value": "swiss_post", "label": { "en": "Swiss Post" } },
-            { "value": "hermes", "label": { "en": "Hermes" } },
-            { "value": "post_at", "label": { "en": "Österreichische Post" } },
-            { "value": "royal_mail", "label": { "en": "Royal Mail" } },
-            { "value": "evri", "label": { "en": "Evri" } },
-            { "value": "correos", "label": { "en": "Correos" } },
-            { "value": "correos_express", "label": { "en": "Correos Express" } },
-            { "value": "seur", "label": { "en": "SEUR" } },
-            { "value": "mrw", "label": { "en": "MRW" } },
-            { "value": "brt", "label": { "en": "BRT" } },
-            { "value": "poste_italiane", "label": { "en": "Poste Italiane" } },
-            { "value": "inpost", "label": { "en": "InPost" } },
-            { "value": "poczta_polska", "label": { "en": "Poczta Polska" } },
-            { "value": "postnord", "label": { "en": "PostNord" } },
-            { "value": "canada_post", "label": { "en": "Canada Post" } },
-            { "value": "purolator", "label": { "en": "Purolator" } },
-            { "value": "intelcom", "label": { "en": "Intelcom / Dragonfly" } },
-            { "value": "ontrac", "label": { "en": "OnTrac / LaserShip" } },
-            { "value": "auspost", "label": { "en": "Australia Post" } },
-            { "value": "aliexpress", "label": { "en": "AliExpress / Cainiao" } },
-            { "value": "vinted", "label": { "en": "Vinted" } },
+            {
+              "value": "amazon",
+              "label": { "en": "Amazon", "fr": "Amazon", "de": "Amazon", "es": "Amazon" }
+            },
+            { "value": "ups", "label": { "en": "UPS", "fr": "UPS", "de": "UPS", "es": "UPS" } },
+            {
+              "value": "fedex",
+              "label": { "en": "FedEx", "fr": "FedEx", "de": "FedEx", "es": "FedEx" }
+            },
+            {
+              "value": "usps",
+              "label": { "en": "USPS", "fr": "USPS", "de": "USPS", "es": "USPS" }
+            },
+            { "value": "dhl", "label": { "en": "DHL", "fr": "DHL", "de": "DHL", "es": "DHL" } },
+            { "value": "dpd", "label": { "en": "DPD", "fr": "DPD", "de": "DPD", "es": "DPD" } },
+            { "value": "gls", "label": { "en": "GLS", "fr": "GLS", "de": "GLS", "es": "GLS" } },
+            { "value": "tnt", "label": { "en": "TNT", "fr": "TNT", "de": "TNT", "es": "TNT" } },
+            {
+              "value": "colissimo",
+              "label": {
+                "en": "Colissimo / La Poste",
+                "fr": "Colissimo / La Poste",
+                "de": "Colissimo / La Poste",
+                "es": "Colissimo / La Poste"
+              }
+            },
+            {
+              "value": "chronopost",
+              "label": {
+                "en": "Chronopost",
+                "fr": "Chronopost",
+                "de": "Chronopost",
+                "es": "Chronopost"
+              }
+            },
+            {
+              "value": "mondial_relay",
+              "label": {
+                "en": "Mondial Relay",
+                "fr": "Mondial Relay",
+                "de": "Mondial Relay",
+                "es": "Mondial Relay"
+              }
+            },
+            {
+              "value": "relais_colis",
+              "label": {
+                "en": "Relais Colis",
+                "fr": "Relais Colis",
+                "de": "Relais Colis",
+                "es": "Relais Colis"
+              }
+            },
+            {
+              "value": "colis_prive",
+              "label": {
+                "en": "Colis Privé",
+                "fr": "Colis Privé",
+                "de": "Colis Privé",
+                "es": "Colis Privé"
+              }
+            },
+            {
+              "value": "bpost",
+              "label": { "en": "bpost", "fr": "bpost", "de": "bpost", "es": "bpost" }
+            },
+            {
+              "value": "postnl",
+              "label": { "en": "PostNL", "fr": "PostNL", "de": "PostNL", "es": "PostNL" }
+            },
+            {
+              "value": "swiss_post",
+              "label": {
+                "en": "Swiss Post",
+                "fr": "Swiss Post",
+                "de": "Swiss Post",
+                "es": "Swiss Post"
+              }
+            },
+            {
+              "value": "hermes",
+              "label": { "en": "Hermes", "fr": "Hermes", "de": "Hermes", "es": "Hermes" }
+            },
+            {
+              "value": "post_at",
+              "label": {
+                "en": "Österreichische Post",
+                "fr": "Österreichische Post",
+                "de": "Österreichische Post",
+                "es": "Österreichische Post"
+              }
+            },
+            {
+              "value": "royal_mail",
+              "label": {
+                "en": "Royal Mail",
+                "fr": "Royal Mail",
+                "de": "Royal Mail",
+                "es": "Royal Mail"
+              }
+            },
+            {
+              "value": "evri",
+              "label": { "en": "Evri", "fr": "Evri", "de": "Evri", "es": "Evri" }
+            },
+            {
+              "value": "correos",
+              "label": { "en": "Correos", "fr": "Correos", "de": "Correos", "es": "Correos" }
+            },
+            {
+              "value": "correos_express",
+              "label": {
+                "en": "Correos Express",
+                "fr": "Correos Express",
+                "de": "Correos Express",
+                "es": "Correos Express"
+              }
+            },
+            {
+              "value": "seur",
+              "label": { "en": "SEUR", "fr": "SEUR", "de": "SEUR", "es": "SEUR" }
+            },
+            { "value": "mrw", "label": { "en": "MRW", "fr": "MRW", "de": "MRW", "es": "MRW" } },
+            { "value": "brt", "label": { "en": "BRT", "fr": "BRT", "de": "BRT", "es": "BRT" } },
+            {
+              "value": "poste_italiane",
+              "label": {
+                "en": "Poste Italiane",
+                "fr": "Poste Italiane",
+                "de": "Poste Italiane",
+                "es": "Poste Italiane"
+              }
+            },
+            {
+              "value": "inpost",
+              "label": { "en": "InPost", "fr": "InPost", "de": "InPost", "es": "InPost" }
+            },
+            {
+              "value": "poczta_polska",
+              "label": {
+                "en": "Poczta Polska",
+                "fr": "Poczta Polska",
+                "de": "Poczta Polska",
+                "es": "Poczta Polska"
+              }
+            },
+            {
+              "value": "postnord",
+              "label": { "en": "PostNord", "fr": "PostNord", "de": "PostNord", "es": "PostNord" }
+            },
+            {
+              "value": "canada_post",
+              "label": {
+                "en": "Canada Post",
+                "fr": "Canada Post",
+                "de": "Canada Post",
+                "es": "Canada Post"
+              }
+            },
+            {
+              "value": "purolator",
+              "label": {
+                "en": "Purolator",
+                "fr": "Purolator",
+                "de": "Purolator",
+                "es": "Purolator"
+              }
+            },
+            {
+              "value": "intelcom",
+              "label": {
+                "en": "Intelcom / Dragonfly",
+                "fr": "Intelcom / Dragonfly",
+                "de": "Intelcom / Dragonfly",
+                "es": "Intelcom / Dragonfly"
+              }
+            },
+            {
+              "value": "ontrac",
+              "label": {
+                "en": "OnTrac / LaserShip",
+                "fr": "OnTrac / LaserShip",
+                "de": "OnTrac / LaserShip",
+                "es": "OnTrac / LaserShip"
+              }
+            },
+            {
+              "value": "auspost",
+              "label": {
+                "en": "Australia Post",
+                "fr": "Australia Post",
+                "de": "Australia Post",
+                "es": "Australia Post"
+              }
+            },
+            {
+              "value": "aliexpress",
+              "label": {
+                "en": "AliExpress / Cainiao",
+                "fr": "AliExpress / Cainiao",
+                "de": "AliExpress / Cainiao",
+                "es": "AliExpress / Cainiao"
+              }
+            },
+            {
+              "value": "vinted",
+              "label": { "en": "Vinted", "fr": "Vinted", "de": "Vinted", "es": "Vinted" }
+            },
             {
               "value": "other",
               "label": {
@@ -974,42 +1835,214 @@
             "es": "Transportistas (todos si vacío)"
           },
           "options": [
-            { "value": "amazon", "label": { "en": "Amazon" } },
-            { "value": "ups", "label": { "en": "UPS" } },
-            { "value": "fedex", "label": { "en": "FedEx" } },
-            { "value": "usps", "label": { "en": "USPS" } },
-            { "value": "dhl", "label": { "en": "DHL" } },
-            { "value": "dpd", "label": { "en": "DPD" } },
-            { "value": "gls", "label": { "en": "GLS" } },
-            { "value": "tnt", "label": { "en": "TNT" } },
-            { "value": "colissimo", "label": { "en": "Colissimo / La Poste" } },
-            { "value": "chronopost", "label": { "en": "Chronopost" } },
-            { "value": "mondial_relay", "label": { "en": "Mondial Relay" } },
-            { "value": "relais_colis", "label": { "en": "Relais Colis" } },
-            { "value": "colis_prive", "label": { "en": "Colis Privé" } },
-            { "value": "bpost", "label": { "en": "bpost" } },
-            { "value": "postnl", "label": { "en": "PostNL" } },
-            { "value": "swiss_post", "label": { "en": "Swiss Post" } },
-            { "value": "hermes", "label": { "en": "Hermes" } },
-            { "value": "post_at", "label": { "en": "Österreichische Post" } },
-            { "value": "royal_mail", "label": { "en": "Royal Mail" } },
-            { "value": "evri", "label": { "en": "Evri" } },
-            { "value": "correos", "label": { "en": "Correos" } },
-            { "value": "correos_express", "label": { "en": "Correos Express" } },
-            { "value": "seur", "label": { "en": "SEUR" } },
-            { "value": "mrw", "label": { "en": "MRW" } },
-            { "value": "brt", "label": { "en": "BRT" } },
-            { "value": "poste_italiane", "label": { "en": "Poste Italiane" } },
-            { "value": "inpost", "label": { "en": "InPost" } },
-            { "value": "poczta_polska", "label": { "en": "Poczta Polska" } },
-            { "value": "postnord", "label": { "en": "PostNord" } },
-            { "value": "canada_post", "label": { "en": "Canada Post" } },
-            { "value": "purolator", "label": { "en": "Purolator" } },
-            { "value": "intelcom", "label": { "en": "Intelcom / Dragonfly" } },
-            { "value": "ontrac", "label": { "en": "OnTrac / LaserShip" } },
-            { "value": "auspost", "label": { "en": "Australia Post" } },
-            { "value": "aliexpress", "label": { "en": "AliExpress / Cainiao" } },
-            { "value": "vinted", "label": { "en": "Vinted" } },
+            {
+              "value": "amazon",
+              "label": { "en": "Amazon", "fr": "Amazon", "de": "Amazon", "es": "Amazon" }
+            },
+            { "value": "ups", "label": { "en": "UPS", "fr": "UPS", "de": "UPS", "es": "UPS" } },
+            {
+              "value": "fedex",
+              "label": { "en": "FedEx", "fr": "FedEx", "de": "FedEx", "es": "FedEx" }
+            },
+            {
+              "value": "usps",
+              "label": { "en": "USPS", "fr": "USPS", "de": "USPS", "es": "USPS" }
+            },
+            { "value": "dhl", "label": { "en": "DHL", "fr": "DHL", "de": "DHL", "es": "DHL" } },
+            { "value": "dpd", "label": { "en": "DPD", "fr": "DPD", "de": "DPD", "es": "DPD" } },
+            { "value": "gls", "label": { "en": "GLS", "fr": "GLS", "de": "GLS", "es": "GLS" } },
+            { "value": "tnt", "label": { "en": "TNT", "fr": "TNT", "de": "TNT", "es": "TNT" } },
+            {
+              "value": "colissimo",
+              "label": {
+                "en": "Colissimo / La Poste",
+                "fr": "Colissimo / La Poste",
+                "de": "Colissimo / La Poste",
+                "es": "Colissimo / La Poste"
+              }
+            },
+            {
+              "value": "chronopost",
+              "label": {
+                "en": "Chronopost",
+                "fr": "Chronopost",
+                "de": "Chronopost",
+                "es": "Chronopost"
+              }
+            },
+            {
+              "value": "mondial_relay",
+              "label": {
+                "en": "Mondial Relay",
+                "fr": "Mondial Relay",
+                "de": "Mondial Relay",
+                "es": "Mondial Relay"
+              }
+            },
+            {
+              "value": "relais_colis",
+              "label": {
+                "en": "Relais Colis",
+                "fr": "Relais Colis",
+                "de": "Relais Colis",
+                "es": "Relais Colis"
+              }
+            },
+            {
+              "value": "colis_prive",
+              "label": {
+                "en": "Colis Privé",
+                "fr": "Colis Privé",
+                "de": "Colis Privé",
+                "es": "Colis Privé"
+              }
+            },
+            {
+              "value": "bpost",
+              "label": { "en": "bpost", "fr": "bpost", "de": "bpost", "es": "bpost" }
+            },
+            {
+              "value": "postnl",
+              "label": { "en": "PostNL", "fr": "PostNL", "de": "PostNL", "es": "PostNL" }
+            },
+            {
+              "value": "swiss_post",
+              "label": {
+                "en": "Swiss Post",
+                "fr": "Swiss Post",
+                "de": "Swiss Post",
+                "es": "Swiss Post"
+              }
+            },
+            {
+              "value": "hermes",
+              "label": { "en": "Hermes", "fr": "Hermes", "de": "Hermes", "es": "Hermes" }
+            },
+            {
+              "value": "post_at",
+              "label": {
+                "en": "Österreichische Post",
+                "fr": "Österreichische Post",
+                "de": "Österreichische Post",
+                "es": "Österreichische Post"
+              }
+            },
+            {
+              "value": "royal_mail",
+              "label": {
+                "en": "Royal Mail",
+                "fr": "Royal Mail",
+                "de": "Royal Mail",
+                "es": "Royal Mail"
+              }
+            },
+            {
+              "value": "evri",
+              "label": { "en": "Evri", "fr": "Evri", "de": "Evri", "es": "Evri" }
+            },
+            {
+              "value": "correos",
+              "label": { "en": "Correos", "fr": "Correos", "de": "Correos", "es": "Correos" }
+            },
+            {
+              "value": "correos_express",
+              "label": {
+                "en": "Correos Express",
+                "fr": "Correos Express",
+                "de": "Correos Express",
+                "es": "Correos Express"
+              }
+            },
+            {
+              "value": "seur",
+              "label": { "en": "SEUR", "fr": "SEUR", "de": "SEUR", "es": "SEUR" }
+            },
+            { "value": "mrw", "label": { "en": "MRW", "fr": "MRW", "de": "MRW", "es": "MRW" } },
+            { "value": "brt", "label": { "en": "BRT", "fr": "BRT", "de": "BRT", "es": "BRT" } },
+            {
+              "value": "poste_italiane",
+              "label": {
+                "en": "Poste Italiane",
+                "fr": "Poste Italiane",
+                "de": "Poste Italiane",
+                "es": "Poste Italiane"
+              }
+            },
+            {
+              "value": "inpost",
+              "label": { "en": "InPost", "fr": "InPost", "de": "InPost", "es": "InPost" }
+            },
+            {
+              "value": "poczta_polska",
+              "label": {
+                "en": "Poczta Polska",
+                "fr": "Poczta Polska",
+                "de": "Poczta Polska",
+                "es": "Poczta Polska"
+              }
+            },
+            {
+              "value": "postnord",
+              "label": { "en": "PostNord", "fr": "PostNord", "de": "PostNord", "es": "PostNord" }
+            },
+            {
+              "value": "canada_post",
+              "label": {
+                "en": "Canada Post",
+                "fr": "Canada Post",
+                "de": "Canada Post",
+                "es": "Canada Post"
+              }
+            },
+            {
+              "value": "purolator",
+              "label": {
+                "en": "Purolator",
+                "fr": "Purolator",
+                "de": "Purolator",
+                "es": "Purolator"
+              }
+            },
+            {
+              "value": "intelcom",
+              "label": {
+                "en": "Intelcom / Dragonfly",
+                "fr": "Intelcom / Dragonfly",
+                "de": "Intelcom / Dragonfly",
+                "es": "Intelcom / Dragonfly"
+              }
+            },
+            {
+              "value": "ontrac",
+              "label": {
+                "en": "OnTrac / LaserShip",
+                "fr": "OnTrac / LaserShip",
+                "de": "OnTrac / LaserShip",
+                "es": "OnTrac / LaserShip"
+              }
+            },
+            {
+              "value": "auspost",
+              "label": {
+                "en": "Australia Post",
+                "fr": "Australia Post",
+                "de": "Australia Post",
+                "es": "Australia Post"
+              }
+            },
+            {
+              "value": "aliexpress",
+              "label": {
+                "en": "AliExpress / Cainiao",
+                "fr": "AliExpress / Cainiao",
+                "de": "AliExpress / Cainiao",
+                "es": "AliExpress / Cainiao"
+              }
+            },
+            {
+              "value": "vinted",
+              "label": { "en": "Vinted", "fr": "Vinted", "de": "Vinted", "es": "Vinted" }
+            },
             {
               "value": "other",
               "label": {
@@ -1149,42 +2182,214 @@
                 "es": "Todos los transportistas"
               }
             },
-            { "value": "amazon", "label": { "en": "Amazon" } },
-            { "value": "ups", "label": { "en": "UPS" } },
-            { "value": "fedex", "label": { "en": "FedEx" } },
-            { "value": "usps", "label": { "en": "USPS" } },
-            { "value": "dhl", "label": { "en": "DHL" } },
-            { "value": "dpd", "label": { "en": "DPD" } },
-            { "value": "gls", "label": { "en": "GLS" } },
-            { "value": "tnt", "label": { "en": "TNT" } },
-            { "value": "colissimo", "label": { "en": "Colissimo / La Poste" } },
-            { "value": "chronopost", "label": { "en": "Chronopost" } },
-            { "value": "mondial_relay", "label": { "en": "Mondial Relay" } },
-            { "value": "relais_colis", "label": { "en": "Relais Colis" } },
-            { "value": "colis_prive", "label": { "en": "Colis Privé" } },
-            { "value": "bpost", "label": { "en": "bpost" } },
-            { "value": "postnl", "label": { "en": "PostNL" } },
-            { "value": "swiss_post", "label": { "en": "Swiss Post" } },
-            { "value": "hermes", "label": { "en": "Hermes" } },
-            { "value": "post_at", "label": { "en": "Österreichische Post" } },
-            { "value": "royal_mail", "label": { "en": "Royal Mail" } },
-            { "value": "evri", "label": { "en": "Evri" } },
-            { "value": "correos", "label": { "en": "Correos" } },
-            { "value": "correos_express", "label": { "en": "Correos Express" } },
-            { "value": "seur", "label": { "en": "SEUR" } },
-            { "value": "mrw", "label": { "en": "MRW" } },
-            { "value": "brt", "label": { "en": "BRT" } },
-            { "value": "poste_italiane", "label": { "en": "Poste Italiane" } },
-            { "value": "inpost", "label": { "en": "InPost" } },
-            { "value": "poczta_polska", "label": { "en": "Poczta Polska" } },
-            { "value": "postnord", "label": { "en": "PostNord" } },
-            { "value": "canada_post", "label": { "en": "Canada Post" } },
-            { "value": "purolator", "label": { "en": "Purolator" } },
-            { "value": "intelcom", "label": { "en": "Intelcom / Dragonfly" } },
-            { "value": "ontrac", "label": { "en": "OnTrac / LaserShip" } },
-            { "value": "auspost", "label": { "en": "Australia Post" } },
-            { "value": "aliexpress", "label": { "en": "AliExpress / Cainiao" } },
-            { "value": "vinted", "label": { "en": "Vinted" } },
+            {
+              "value": "amazon",
+              "label": { "en": "Amazon", "fr": "Amazon", "de": "Amazon", "es": "Amazon" }
+            },
+            { "value": "ups", "label": { "en": "UPS", "fr": "UPS", "de": "UPS", "es": "UPS" } },
+            {
+              "value": "fedex",
+              "label": { "en": "FedEx", "fr": "FedEx", "de": "FedEx", "es": "FedEx" }
+            },
+            {
+              "value": "usps",
+              "label": { "en": "USPS", "fr": "USPS", "de": "USPS", "es": "USPS" }
+            },
+            { "value": "dhl", "label": { "en": "DHL", "fr": "DHL", "de": "DHL", "es": "DHL" } },
+            { "value": "dpd", "label": { "en": "DPD", "fr": "DPD", "de": "DPD", "es": "DPD" } },
+            { "value": "gls", "label": { "en": "GLS", "fr": "GLS", "de": "GLS", "es": "GLS" } },
+            { "value": "tnt", "label": { "en": "TNT", "fr": "TNT", "de": "TNT", "es": "TNT" } },
+            {
+              "value": "colissimo",
+              "label": {
+                "en": "Colissimo / La Poste",
+                "fr": "Colissimo / La Poste",
+                "de": "Colissimo / La Poste",
+                "es": "Colissimo / La Poste"
+              }
+            },
+            {
+              "value": "chronopost",
+              "label": {
+                "en": "Chronopost",
+                "fr": "Chronopost",
+                "de": "Chronopost",
+                "es": "Chronopost"
+              }
+            },
+            {
+              "value": "mondial_relay",
+              "label": {
+                "en": "Mondial Relay",
+                "fr": "Mondial Relay",
+                "de": "Mondial Relay",
+                "es": "Mondial Relay"
+              }
+            },
+            {
+              "value": "relais_colis",
+              "label": {
+                "en": "Relais Colis",
+                "fr": "Relais Colis",
+                "de": "Relais Colis",
+                "es": "Relais Colis"
+              }
+            },
+            {
+              "value": "colis_prive",
+              "label": {
+                "en": "Colis Privé",
+                "fr": "Colis Privé",
+                "de": "Colis Privé",
+                "es": "Colis Privé"
+              }
+            },
+            {
+              "value": "bpost",
+              "label": { "en": "bpost", "fr": "bpost", "de": "bpost", "es": "bpost" }
+            },
+            {
+              "value": "postnl",
+              "label": { "en": "PostNL", "fr": "PostNL", "de": "PostNL", "es": "PostNL" }
+            },
+            {
+              "value": "swiss_post",
+              "label": {
+                "en": "Swiss Post",
+                "fr": "Swiss Post",
+                "de": "Swiss Post",
+                "es": "Swiss Post"
+              }
+            },
+            {
+              "value": "hermes",
+              "label": { "en": "Hermes", "fr": "Hermes", "de": "Hermes", "es": "Hermes" }
+            },
+            {
+              "value": "post_at",
+              "label": {
+                "en": "Österreichische Post",
+                "fr": "Österreichische Post",
+                "de": "Österreichische Post",
+                "es": "Österreichische Post"
+              }
+            },
+            {
+              "value": "royal_mail",
+              "label": {
+                "en": "Royal Mail",
+                "fr": "Royal Mail",
+                "de": "Royal Mail",
+                "es": "Royal Mail"
+              }
+            },
+            {
+              "value": "evri",
+              "label": { "en": "Evri", "fr": "Evri", "de": "Evri", "es": "Evri" }
+            },
+            {
+              "value": "correos",
+              "label": { "en": "Correos", "fr": "Correos", "de": "Correos", "es": "Correos" }
+            },
+            {
+              "value": "correos_express",
+              "label": {
+                "en": "Correos Express",
+                "fr": "Correos Express",
+                "de": "Correos Express",
+                "es": "Correos Express"
+              }
+            },
+            {
+              "value": "seur",
+              "label": { "en": "SEUR", "fr": "SEUR", "de": "SEUR", "es": "SEUR" }
+            },
+            { "value": "mrw", "label": { "en": "MRW", "fr": "MRW", "de": "MRW", "es": "MRW" } },
+            { "value": "brt", "label": { "en": "BRT", "fr": "BRT", "de": "BRT", "es": "BRT" } },
+            {
+              "value": "poste_italiane",
+              "label": {
+                "en": "Poste Italiane",
+                "fr": "Poste Italiane",
+                "de": "Poste Italiane",
+                "es": "Poste Italiane"
+              }
+            },
+            {
+              "value": "inpost",
+              "label": { "en": "InPost", "fr": "InPost", "de": "InPost", "es": "InPost" }
+            },
+            {
+              "value": "poczta_polska",
+              "label": {
+                "en": "Poczta Polska",
+                "fr": "Poczta Polska",
+                "de": "Poczta Polska",
+                "es": "Poczta Polska"
+              }
+            },
+            {
+              "value": "postnord",
+              "label": { "en": "PostNord", "fr": "PostNord", "de": "PostNord", "es": "PostNord" }
+            },
+            {
+              "value": "canada_post",
+              "label": {
+                "en": "Canada Post",
+                "fr": "Canada Post",
+                "de": "Canada Post",
+                "es": "Canada Post"
+              }
+            },
+            {
+              "value": "purolator",
+              "label": {
+                "en": "Purolator",
+                "fr": "Purolator",
+                "de": "Purolator",
+                "es": "Purolator"
+              }
+            },
+            {
+              "value": "intelcom",
+              "label": {
+                "en": "Intelcom / Dragonfly",
+                "fr": "Intelcom / Dragonfly",
+                "de": "Intelcom / Dragonfly",
+                "es": "Intelcom / Dragonfly"
+              }
+            },
+            {
+              "value": "ontrac",
+              "label": {
+                "en": "OnTrac / LaserShip",
+                "fr": "OnTrac / LaserShip",
+                "de": "OnTrac / LaserShip",
+                "es": "OnTrac / LaserShip"
+              }
+            },
+            {
+              "value": "auspost",
+              "label": {
+                "en": "Australia Post",
+                "fr": "Australia Post",
+                "de": "Australia Post",
+                "es": "Australia Post"
+              }
+            },
+            {
+              "value": "aliexpress",
+              "label": {
+                "en": "AliExpress / Cainiao",
+                "fr": "AliExpress / Cainiao",
+                "de": "AliExpress / Cainiao",
+                "es": "AliExpress / Cainiao"
+              }
+            },
+            {
+              "value": "vinted",
+              "label": { "en": "Vinted", "fr": "Vinted", "de": "Vinted", "es": "Vinted" }
+            },
             {
               "value": "other",
               "label": {
@@ -1328,42 +2533,214 @@
                 "es": "Todos los transportistas"
               }
             },
-            { "value": "amazon", "label": { "en": "Amazon" } },
-            { "value": "ups", "label": { "en": "UPS" } },
-            { "value": "fedex", "label": { "en": "FedEx" } },
-            { "value": "usps", "label": { "en": "USPS" } },
-            { "value": "dhl", "label": { "en": "DHL" } },
-            { "value": "dpd", "label": { "en": "DPD" } },
-            { "value": "gls", "label": { "en": "GLS" } },
-            { "value": "tnt", "label": { "en": "TNT" } },
-            { "value": "colissimo", "label": { "en": "Colissimo / La Poste" } },
-            { "value": "chronopost", "label": { "en": "Chronopost" } },
-            { "value": "mondial_relay", "label": { "en": "Mondial Relay" } },
-            { "value": "relais_colis", "label": { "en": "Relais Colis" } },
-            { "value": "colis_prive", "label": { "en": "Colis Privé" } },
-            { "value": "bpost", "label": { "en": "bpost" } },
-            { "value": "postnl", "label": { "en": "PostNL" } },
-            { "value": "swiss_post", "label": { "en": "Swiss Post" } },
-            { "value": "hermes", "label": { "en": "Hermes" } },
-            { "value": "post_at", "label": { "en": "Österreichische Post" } },
-            { "value": "royal_mail", "label": { "en": "Royal Mail" } },
-            { "value": "evri", "label": { "en": "Evri" } },
-            { "value": "correos", "label": { "en": "Correos" } },
-            { "value": "correos_express", "label": { "en": "Correos Express" } },
-            { "value": "seur", "label": { "en": "SEUR" } },
-            { "value": "mrw", "label": { "en": "MRW" } },
-            { "value": "brt", "label": { "en": "BRT" } },
-            { "value": "poste_italiane", "label": { "en": "Poste Italiane" } },
-            { "value": "inpost", "label": { "en": "InPost" } },
-            { "value": "poczta_polska", "label": { "en": "Poczta Polska" } },
-            { "value": "postnord", "label": { "en": "PostNord" } },
-            { "value": "canada_post", "label": { "en": "Canada Post" } },
-            { "value": "purolator", "label": { "en": "Purolator" } },
-            { "value": "intelcom", "label": { "en": "Intelcom / Dragonfly" } },
-            { "value": "ontrac", "label": { "en": "OnTrac / LaserShip" } },
-            { "value": "auspost", "label": { "en": "Australia Post" } },
-            { "value": "aliexpress", "label": { "en": "AliExpress / Cainiao" } },
-            { "value": "vinted", "label": { "en": "Vinted" } },
+            {
+              "value": "amazon",
+              "label": { "en": "Amazon", "fr": "Amazon", "de": "Amazon", "es": "Amazon" }
+            },
+            { "value": "ups", "label": { "en": "UPS", "fr": "UPS", "de": "UPS", "es": "UPS" } },
+            {
+              "value": "fedex",
+              "label": { "en": "FedEx", "fr": "FedEx", "de": "FedEx", "es": "FedEx" }
+            },
+            {
+              "value": "usps",
+              "label": { "en": "USPS", "fr": "USPS", "de": "USPS", "es": "USPS" }
+            },
+            { "value": "dhl", "label": { "en": "DHL", "fr": "DHL", "de": "DHL", "es": "DHL" } },
+            { "value": "dpd", "label": { "en": "DPD", "fr": "DPD", "de": "DPD", "es": "DPD" } },
+            { "value": "gls", "label": { "en": "GLS", "fr": "GLS", "de": "GLS", "es": "GLS" } },
+            { "value": "tnt", "label": { "en": "TNT", "fr": "TNT", "de": "TNT", "es": "TNT" } },
+            {
+              "value": "colissimo",
+              "label": {
+                "en": "Colissimo / La Poste",
+                "fr": "Colissimo / La Poste",
+                "de": "Colissimo / La Poste",
+                "es": "Colissimo / La Poste"
+              }
+            },
+            {
+              "value": "chronopost",
+              "label": {
+                "en": "Chronopost",
+                "fr": "Chronopost",
+                "de": "Chronopost",
+                "es": "Chronopost"
+              }
+            },
+            {
+              "value": "mondial_relay",
+              "label": {
+                "en": "Mondial Relay",
+                "fr": "Mondial Relay",
+                "de": "Mondial Relay",
+                "es": "Mondial Relay"
+              }
+            },
+            {
+              "value": "relais_colis",
+              "label": {
+                "en": "Relais Colis",
+                "fr": "Relais Colis",
+                "de": "Relais Colis",
+                "es": "Relais Colis"
+              }
+            },
+            {
+              "value": "colis_prive",
+              "label": {
+                "en": "Colis Privé",
+                "fr": "Colis Privé",
+                "de": "Colis Privé",
+                "es": "Colis Privé"
+              }
+            },
+            {
+              "value": "bpost",
+              "label": { "en": "bpost", "fr": "bpost", "de": "bpost", "es": "bpost" }
+            },
+            {
+              "value": "postnl",
+              "label": { "en": "PostNL", "fr": "PostNL", "de": "PostNL", "es": "PostNL" }
+            },
+            {
+              "value": "swiss_post",
+              "label": {
+                "en": "Swiss Post",
+                "fr": "Swiss Post",
+                "de": "Swiss Post",
+                "es": "Swiss Post"
+              }
+            },
+            {
+              "value": "hermes",
+              "label": { "en": "Hermes", "fr": "Hermes", "de": "Hermes", "es": "Hermes" }
+            },
+            {
+              "value": "post_at",
+              "label": {
+                "en": "Österreichische Post",
+                "fr": "Österreichische Post",
+                "de": "Österreichische Post",
+                "es": "Österreichische Post"
+              }
+            },
+            {
+              "value": "royal_mail",
+              "label": {
+                "en": "Royal Mail",
+                "fr": "Royal Mail",
+                "de": "Royal Mail",
+                "es": "Royal Mail"
+              }
+            },
+            {
+              "value": "evri",
+              "label": { "en": "Evri", "fr": "Evri", "de": "Evri", "es": "Evri" }
+            },
+            {
+              "value": "correos",
+              "label": { "en": "Correos", "fr": "Correos", "de": "Correos", "es": "Correos" }
+            },
+            {
+              "value": "correos_express",
+              "label": {
+                "en": "Correos Express",
+                "fr": "Correos Express",
+                "de": "Correos Express",
+                "es": "Correos Express"
+              }
+            },
+            {
+              "value": "seur",
+              "label": { "en": "SEUR", "fr": "SEUR", "de": "SEUR", "es": "SEUR" }
+            },
+            { "value": "mrw", "label": { "en": "MRW", "fr": "MRW", "de": "MRW", "es": "MRW" } },
+            { "value": "brt", "label": { "en": "BRT", "fr": "BRT", "de": "BRT", "es": "BRT" } },
+            {
+              "value": "poste_italiane",
+              "label": {
+                "en": "Poste Italiane",
+                "fr": "Poste Italiane",
+                "de": "Poste Italiane",
+                "es": "Poste Italiane"
+              }
+            },
+            {
+              "value": "inpost",
+              "label": { "en": "InPost", "fr": "InPost", "de": "InPost", "es": "InPost" }
+            },
+            {
+              "value": "poczta_polska",
+              "label": {
+                "en": "Poczta Polska",
+                "fr": "Poczta Polska",
+                "de": "Poczta Polska",
+                "es": "Poczta Polska"
+              }
+            },
+            {
+              "value": "postnord",
+              "label": { "en": "PostNord", "fr": "PostNord", "de": "PostNord", "es": "PostNord" }
+            },
+            {
+              "value": "canada_post",
+              "label": {
+                "en": "Canada Post",
+                "fr": "Canada Post",
+                "de": "Canada Post",
+                "es": "Canada Post"
+              }
+            },
+            {
+              "value": "purolator",
+              "label": {
+                "en": "Purolator",
+                "fr": "Purolator",
+                "de": "Purolator",
+                "es": "Purolator"
+              }
+            },
+            {
+              "value": "intelcom",
+              "label": {
+                "en": "Intelcom / Dragonfly",
+                "fr": "Intelcom / Dragonfly",
+                "de": "Intelcom / Dragonfly",
+                "es": "Intelcom / Dragonfly"
+              }
+            },
+            {
+              "value": "ontrac",
+              "label": {
+                "en": "OnTrac / LaserShip",
+                "fr": "OnTrac / LaserShip",
+                "de": "OnTrac / LaserShip",
+                "es": "OnTrac / LaserShip"
+              }
+            },
+            {
+              "value": "auspost",
+              "label": {
+                "en": "Australia Post",
+                "fr": "Australia Post",
+                "de": "Australia Post",
+                "es": "Australia Post"
+              }
+            },
+            {
+              "value": "aliexpress",
+              "label": {
+                "en": "AliExpress / Cainiao",
+                "fr": "AliExpress / Cainiao",
+                "de": "AliExpress / Cainiao",
+                "es": "AliExpress / Cainiao"
+              }
+            },
+            {
+              "value": "vinted",
+              "label": { "en": "Vinted", "fr": "Vinted", "de": "Vinted", "es": "Vinted" }
+            },
             {
               "value": "other",
               "label": {
@@ -1509,42 +2886,214 @@
                 "es": "Todos los transportistas"
               }
             },
-            { "value": "amazon", "label": { "en": "Amazon" } },
-            { "value": "ups", "label": { "en": "UPS" } },
-            { "value": "fedex", "label": { "en": "FedEx" } },
-            { "value": "usps", "label": { "en": "USPS" } },
-            { "value": "dhl", "label": { "en": "DHL" } },
-            { "value": "dpd", "label": { "en": "DPD" } },
-            { "value": "gls", "label": { "en": "GLS" } },
-            { "value": "tnt", "label": { "en": "TNT" } },
-            { "value": "colissimo", "label": { "en": "Colissimo / La Poste" } },
-            { "value": "chronopost", "label": { "en": "Chronopost" } },
-            { "value": "mondial_relay", "label": { "en": "Mondial Relay" } },
-            { "value": "relais_colis", "label": { "en": "Relais Colis" } },
-            { "value": "colis_prive", "label": { "en": "Colis Privé" } },
-            { "value": "bpost", "label": { "en": "bpost" } },
-            { "value": "postnl", "label": { "en": "PostNL" } },
-            { "value": "swiss_post", "label": { "en": "Swiss Post" } },
-            { "value": "hermes", "label": { "en": "Hermes" } },
-            { "value": "post_at", "label": { "en": "Österreichische Post" } },
-            { "value": "royal_mail", "label": { "en": "Royal Mail" } },
-            { "value": "evri", "label": { "en": "Evri" } },
-            { "value": "correos", "label": { "en": "Correos" } },
-            { "value": "correos_express", "label": { "en": "Correos Express" } },
-            { "value": "seur", "label": { "en": "SEUR" } },
-            { "value": "mrw", "label": { "en": "MRW" } },
-            { "value": "brt", "label": { "en": "BRT" } },
-            { "value": "poste_italiane", "label": { "en": "Poste Italiane" } },
-            { "value": "inpost", "label": { "en": "InPost" } },
-            { "value": "poczta_polska", "label": { "en": "Poczta Polska" } },
-            { "value": "postnord", "label": { "en": "PostNord" } },
-            { "value": "canada_post", "label": { "en": "Canada Post" } },
-            { "value": "purolator", "label": { "en": "Purolator" } },
-            { "value": "intelcom", "label": { "en": "Intelcom / Dragonfly" } },
-            { "value": "ontrac", "label": { "en": "OnTrac / LaserShip" } },
-            { "value": "auspost", "label": { "en": "Australia Post" } },
-            { "value": "aliexpress", "label": { "en": "AliExpress / Cainiao" } },
-            { "value": "vinted", "label": { "en": "Vinted" } },
+            {
+              "value": "amazon",
+              "label": { "en": "Amazon", "fr": "Amazon", "de": "Amazon", "es": "Amazon" }
+            },
+            { "value": "ups", "label": { "en": "UPS", "fr": "UPS", "de": "UPS", "es": "UPS" } },
+            {
+              "value": "fedex",
+              "label": { "en": "FedEx", "fr": "FedEx", "de": "FedEx", "es": "FedEx" }
+            },
+            {
+              "value": "usps",
+              "label": { "en": "USPS", "fr": "USPS", "de": "USPS", "es": "USPS" }
+            },
+            { "value": "dhl", "label": { "en": "DHL", "fr": "DHL", "de": "DHL", "es": "DHL" } },
+            { "value": "dpd", "label": { "en": "DPD", "fr": "DPD", "de": "DPD", "es": "DPD" } },
+            { "value": "gls", "label": { "en": "GLS", "fr": "GLS", "de": "GLS", "es": "GLS" } },
+            { "value": "tnt", "label": { "en": "TNT", "fr": "TNT", "de": "TNT", "es": "TNT" } },
+            {
+              "value": "colissimo",
+              "label": {
+                "en": "Colissimo / La Poste",
+                "fr": "Colissimo / La Poste",
+                "de": "Colissimo / La Poste",
+                "es": "Colissimo / La Poste"
+              }
+            },
+            {
+              "value": "chronopost",
+              "label": {
+                "en": "Chronopost",
+                "fr": "Chronopost",
+                "de": "Chronopost",
+                "es": "Chronopost"
+              }
+            },
+            {
+              "value": "mondial_relay",
+              "label": {
+                "en": "Mondial Relay",
+                "fr": "Mondial Relay",
+                "de": "Mondial Relay",
+                "es": "Mondial Relay"
+              }
+            },
+            {
+              "value": "relais_colis",
+              "label": {
+                "en": "Relais Colis",
+                "fr": "Relais Colis",
+                "de": "Relais Colis",
+                "es": "Relais Colis"
+              }
+            },
+            {
+              "value": "colis_prive",
+              "label": {
+                "en": "Colis Privé",
+                "fr": "Colis Privé",
+                "de": "Colis Privé",
+                "es": "Colis Privé"
+              }
+            },
+            {
+              "value": "bpost",
+              "label": { "en": "bpost", "fr": "bpost", "de": "bpost", "es": "bpost" }
+            },
+            {
+              "value": "postnl",
+              "label": { "en": "PostNL", "fr": "PostNL", "de": "PostNL", "es": "PostNL" }
+            },
+            {
+              "value": "swiss_post",
+              "label": {
+                "en": "Swiss Post",
+                "fr": "Swiss Post",
+                "de": "Swiss Post",
+                "es": "Swiss Post"
+              }
+            },
+            {
+              "value": "hermes",
+              "label": { "en": "Hermes", "fr": "Hermes", "de": "Hermes", "es": "Hermes" }
+            },
+            {
+              "value": "post_at",
+              "label": {
+                "en": "Österreichische Post",
+                "fr": "Österreichische Post",
+                "de": "Österreichische Post",
+                "es": "Österreichische Post"
+              }
+            },
+            {
+              "value": "royal_mail",
+              "label": {
+                "en": "Royal Mail",
+                "fr": "Royal Mail",
+                "de": "Royal Mail",
+                "es": "Royal Mail"
+              }
+            },
+            {
+              "value": "evri",
+              "label": { "en": "Evri", "fr": "Evri", "de": "Evri", "es": "Evri" }
+            },
+            {
+              "value": "correos",
+              "label": { "en": "Correos", "fr": "Correos", "de": "Correos", "es": "Correos" }
+            },
+            {
+              "value": "correos_express",
+              "label": {
+                "en": "Correos Express",
+                "fr": "Correos Express",
+                "de": "Correos Express",
+                "es": "Correos Express"
+              }
+            },
+            {
+              "value": "seur",
+              "label": { "en": "SEUR", "fr": "SEUR", "de": "SEUR", "es": "SEUR" }
+            },
+            { "value": "mrw", "label": { "en": "MRW", "fr": "MRW", "de": "MRW", "es": "MRW" } },
+            { "value": "brt", "label": { "en": "BRT", "fr": "BRT", "de": "BRT", "es": "BRT" } },
+            {
+              "value": "poste_italiane",
+              "label": {
+                "en": "Poste Italiane",
+                "fr": "Poste Italiane",
+                "de": "Poste Italiane",
+                "es": "Poste Italiane"
+              }
+            },
+            {
+              "value": "inpost",
+              "label": { "en": "InPost", "fr": "InPost", "de": "InPost", "es": "InPost" }
+            },
+            {
+              "value": "poczta_polska",
+              "label": {
+                "en": "Poczta Polska",
+                "fr": "Poczta Polska",
+                "de": "Poczta Polska",
+                "es": "Poczta Polska"
+              }
+            },
+            {
+              "value": "postnord",
+              "label": { "en": "PostNord", "fr": "PostNord", "de": "PostNord", "es": "PostNord" }
+            },
+            {
+              "value": "canada_post",
+              "label": {
+                "en": "Canada Post",
+                "fr": "Canada Post",
+                "de": "Canada Post",
+                "es": "Canada Post"
+              }
+            },
+            {
+              "value": "purolator",
+              "label": {
+                "en": "Purolator",
+                "fr": "Purolator",
+                "de": "Purolator",
+                "es": "Purolator"
+              }
+            },
+            {
+              "value": "intelcom",
+              "label": {
+                "en": "Intelcom / Dragonfly",
+                "fr": "Intelcom / Dragonfly",
+                "de": "Intelcom / Dragonfly",
+                "es": "Intelcom / Dragonfly"
+              }
+            },
+            {
+              "value": "ontrac",
+              "label": {
+                "en": "OnTrac / LaserShip",
+                "fr": "OnTrac / LaserShip",
+                "de": "OnTrac / LaserShip",
+                "es": "OnTrac / LaserShip"
+              }
+            },
+            {
+              "value": "auspost",
+              "label": {
+                "en": "Australia Post",
+                "fr": "Australia Post",
+                "de": "Australia Post",
+                "es": "Australia Post"
+              }
+            },
+            {
+              "value": "aliexpress",
+              "label": {
+                "en": "AliExpress / Cainiao",
+                "fr": "AliExpress / Cainiao",
+                "de": "AliExpress / Cainiao",
+                "es": "AliExpress / Cainiao"
+              }
+            },
+            {
+              "value": "vinted",
+              "label": { "en": "Vinted", "fr": "Vinted", "de": "Vinted", "es": "Vinted" }
+            },
             {
               "value": "other",
               "label": {
@@ -1596,42 +3145,214 @@
                 "es": "Todos los transportistas"
               }
             },
-            { "value": "amazon", "label": { "en": "Amazon" } },
-            { "value": "ups", "label": { "en": "UPS" } },
-            { "value": "fedex", "label": { "en": "FedEx" } },
-            { "value": "usps", "label": { "en": "USPS" } },
-            { "value": "dhl", "label": { "en": "DHL" } },
-            { "value": "dpd", "label": { "en": "DPD" } },
-            { "value": "gls", "label": { "en": "GLS" } },
-            { "value": "tnt", "label": { "en": "TNT" } },
-            { "value": "colissimo", "label": { "en": "Colissimo / La Poste" } },
-            { "value": "chronopost", "label": { "en": "Chronopost" } },
-            { "value": "mondial_relay", "label": { "en": "Mondial Relay" } },
-            { "value": "relais_colis", "label": { "en": "Relais Colis" } },
-            { "value": "colis_prive", "label": { "en": "Colis Privé" } },
-            { "value": "bpost", "label": { "en": "bpost" } },
-            { "value": "postnl", "label": { "en": "PostNL" } },
-            { "value": "swiss_post", "label": { "en": "Swiss Post" } },
-            { "value": "hermes", "label": { "en": "Hermes" } },
-            { "value": "post_at", "label": { "en": "Österreichische Post" } },
-            { "value": "royal_mail", "label": { "en": "Royal Mail" } },
-            { "value": "evri", "label": { "en": "Evri" } },
-            { "value": "correos", "label": { "en": "Correos" } },
-            { "value": "correos_express", "label": { "en": "Correos Express" } },
-            { "value": "seur", "label": { "en": "SEUR" } },
-            { "value": "mrw", "label": { "en": "MRW" } },
-            { "value": "brt", "label": { "en": "BRT" } },
-            { "value": "poste_italiane", "label": { "en": "Poste Italiane" } },
-            { "value": "inpost", "label": { "en": "InPost" } },
-            { "value": "poczta_polska", "label": { "en": "Poczta Polska" } },
-            { "value": "postnord", "label": { "en": "PostNord" } },
-            { "value": "canada_post", "label": { "en": "Canada Post" } },
-            { "value": "purolator", "label": { "en": "Purolator" } },
-            { "value": "intelcom", "label": { "en": "Intelcom / Dragonfly" } },
-            { "value": "ontrac", "label": { "en": "OnTrac / LaserShip" } },
-            { "value": "auspost", "label": { "en": "Australia Post" } },
-            { "value": "aliexpress", "label": { "en": "AliExpress / Cainiao" } },
-            { "value": "vinted", "label": { "en": "Vinted" } },
+            {
+              "value": "amazon",
+              "label": { "en": "Amazon", "fr": "Amazon", "de": "Amazon", "es": "Amazon" }
+            },
+            { "value": "ups", "label": { "en": "UPS", "fr": "UPS", "de": "UPS", "es": "UPS" } },
+            {
+              "value": "fedex",
+              "label": { "en": "FedEx", "fr": "FedEx", "de": "FedEx", "es": "FedEx" }
+            },
+            {
+              "value": "usps",
+              "label": { "en": "USPS", "fr": "USPS", "de": "USPS", "es": "USPS" }
+            },
+            { "value": "dhl", "label": { "en": "DHL", "fr": "DHL", "de": "DHL", "es": "DHL" } },
+            { "value": "dpd", "label": { "en": "DPD", "fr": "DPD", "de": "DPD", "es": "DPD" } },
+            { "value": "gls", "label": { "en": "GLS", "fr": "GLS", "de": "GLS", "es": "GLS" } },
+            { "value": "tnt", "label": { "en": "TNT", "fr": "TNT", "de": "TNT", "es": "TNT" } },
+            {
+              "value": "colissimo",
+              "label": {
+                "en": "Colissimo / La Poste",
+                "fr": "Colissimo / La Poste",
+                "de": "Colissimo / La Poste",
+                "es": "Colissimo / La Poste"
+              }
+            },
+            {
+              "value": "chronopost",
+              "label": {
+                "en": "Chronopost",
+                "fr": "Chronopost",
+                "de": "Chronopost",
+                "es": "Chronopost"
+              }
+            },
+            {
+              "value": "mondial_relay",
+              "label": {
+                "en": "Mondial Relay",
+                "fr": "Mondial Relay",
+                "de": "Mondial Relay",
+                "es": "Mondial Relay"
+              }
+            },
+            {
+              "value": "relais_colis",
+              "label": {
+                "en": "Relais Colis",
+                "fr": "Relais Colis",
+                "de": "Relais Colis",
+                "es": "Relais Colis"
+              }
+            },
+            {
+              "value": "colis_prive",
+              "label": {
+                "en": "Colis Privé",
+                "fr": "Colis Privé",
+                "de": "Colis Privé",
+                "es": "Colis Privé"
+              }
+            },
+            {
+              "value": "bpost",
+              "label": { "en": "bpost", "fr": "bpost", "de": "bpost", "es": "bpost" }
+            },
+            {
+              "value": "postnl",
+              "label": { "en": "PostNL", "fr": "PostNL", "de": "PostNL", "es": "PostNL" }
+            },
+            {
+              "value": "swiss_post",
+              "label": {
+                "en": "Swiss Post",
+                "fr": "Swiss Post",
+                "de": "Swiss Post",
+                "es": "Swiss Post"
+              }
+            },
+            {
+              "value": "hermes",
+              "label": { "en": "Hermes", "fr": "Hermes", "de": "Hermes", "es": "Hermes" }
+            },
+            {
+              "value": "post_at",
+              "label": {
+                "en": "Österreichische Post",
+                "fr": "Österreichische Post",
+                "de": "Österreichische Post",
+                "es": "Österreichische Post"
+              }
+            },
+            {
+              "value": "royal_mail",
+              "label": {
+                "en": "Royal Mail",
+                "fr": "Royal Mail",
+                "de": "Royal Mail",
+                "es": "Royal Mail"
+              }
+            },
+            {
+              "value": "evri",
+              "label": { "en": "Evri", "fr": "Evri", "de": "Evri", "es": "Evri" }
+            },
+            {
+              "value": "correos",
+              "label": { "en": "Correos", "fr": "Correos", "de": "Correos", "es": "Correos" }
+            },
+            {
+              "value": "correos_express",
+              "label": {
+                "en": "Correos Express",
+                "fr": "Correos Express",
+                "de": "Correos Express",
+                "es": "Correos Express"
+              }
+            },
+            {
+              "value": "seur",
+              "label": { "en": "SEUR", "fr": "SEUR", "de": "SEUR", "es": "SEUR" }
+            },
+            { "value": "mrw", "label": { "en": "MRW", "fr": "MRW", "de": "MRW", "es": "MRW" } },
+            { "value": "brt", "label": { "en": "BRT", "fr": "BRT", "de": "BRT", "es": "BRT" } },
+            {
+              "value": "poste_italiane",
+              "label": {
+                "en": "Poste Italiane",
+                "fr": "Poste Italiane",
+                "de": "Poste Italiane",
+                "es": "Poste Italiane"
+              }
+            },
+            {
+              "value": "inpost",
+              "label": { "en": "InPost", "fr": "InPost", "de": "InPost", "es": "InPost" }
+            },
+            {
+              "value": "poczta_polska",
+              "label": {
+                "en": "Poczta Polska",
+                "fr": "Poczta Polska",
+                "de": "Poczta Polska",
+                "es": "Poczta Polska"
+              }
+            },
+            {
+              "value": "postnord",
+              "label": { "en": "PostNord", "fr": "PostNord", "de": "PostNord", "es": "PostNord" }
+            },
+            {
+              "value": "canada_post",
+              "label": {
+                "en": "Canada Post",
+                "fr": "Canada Post",
+                "de": "Canada Post",
+                "es": "Canada Post"
+              }
+            },
+            {
+              "value": "purolator",
+              "label": {
+                "en": "Purolator",
+                "fr": "Purolator",
+                "de": "Purolator",
+                "es": "Purolator"
+              }
+            },
+            {
+              "value": "intelcom",
+              "label": {
+                "en": "Intelcom / Dragonfly",
+                "fr": "Intelcom / Dragonfly",
+                "de": "Intelcom / Dragonfly",
+                "es": "Intelcom / Dragonfly"
+              }
+            },
+            {
+              "value": "ontrac",
+              "label": {
+                "en": "OnTrac / LaserShip",
+                "fr": "OnTrac / LaserShip",
+                "de": "OnTrac / LaserShip",
+                "es": "OnTrac / LaserShip"
+              }
+            },
+            {
+              "value": "auspost",
+              "label": {
+                "en": "Australia Post",
+                "fr": "Australia Post",
+                "de": "Australia Post",
+                "es": "Australia Post"
+              }
+            },
+            {
+              "value": "aliexpress",
+              "label": {
+                "en": "AliExpress / Cainiao",
+                "fr": "AliExpress / Cainiao",
+                "de": "AliExpress / Cainiao",
+                "es": "AliExpress / Cainiao"
+              }
+            },
+            {
+              "value": "vinted",
+              "label": { "en": "Vinted", "fr": "Vinted", "de": "Vinted", "es": "Vinted" }
+            },
             {
               "value": "other",
               "label": {

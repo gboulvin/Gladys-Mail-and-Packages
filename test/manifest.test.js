@@ -229,14 +229,10 @@ function* texts(node, path = '') {
   }
 }
 
-// A brand name or a native language name is the same everywhere.
-const isUniversal = (value) => Object.keys(value).length === 1 && value.en;
-
 test('every manifest text is translated in English, French, German and Spanish', () => {
+  // No exemption, brand names included: Gladys does not fall back to English,
+  // a label missing in the user's language shows up empty.
   for (const { path, value } of texts(manifest)) {
-    if (isUniversal(value)) {
-      continue;
-    }
     for (const lang of ['en', 'fr', 'de', 'es']) {
       assert.ok(value[lang], `${path} has no "${lang}" text`);
     }
