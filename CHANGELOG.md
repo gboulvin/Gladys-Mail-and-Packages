@@ -10,6 +10,14 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Security
+
+- `domutils`, used by `mailparser` to read HTML emails, is forced to 4.1.2,
+  which fixes six denial-of-service advisories (GHSA-67qx-9g9r-35qr,
+  GHSA-42h4-gpjh-8xhf, GHSA-qx47-vpjg-465w, GHSA-f3vc-4w2g-4762,
+  GHSA-5pwf-qwq7-cwxj, GHSA-pvqx-4ghw-x6gp). `mailparser` still requires the
+  3.x line, which will get no fix.
+
 ## [1.1.0] - 2026-11-30
 
 ## [1.0.3] - 2026-11-29
