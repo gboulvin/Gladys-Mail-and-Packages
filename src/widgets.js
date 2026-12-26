@@ -16,6 +16,7 @@ import { createLogger, WIDGET_COLORS } from '@gladysassistant/integration-sdk';
 import { ALL_CARRIERS, COUNTER, STATUS } from './constants.js';
 import { carrierName, trackingUrl } from './carriers/index.js';
 import { isConfigured } from './config.js';
+import { dateTimeFormat } from './dateFormat.js';
 import { eachLanguage, t, tl } from './i18n.js';
 import { buildOutputs } from './scenes.js';
 
@@ -48,12 +49,12 @@ function formatDate(date, timezone) {
   return eachLanguage((language) => {
     const options = { dateStyle: 'short', timeStyle: 'short' };
     try {
-      return new Intl.DateTimeFormat(language, {
+      return dateTimeFormat(language, {
         ...options,
         timeZone: timezone || undefined,
       }).format(date);
     } catch {
-      return new Intl.DateTimeFormat(language, options).format(date);
+      return dateTimeFormat(language, options).format(date);
     }
   });
 }

@@ -9,6 +9,7 @@
 // -----------------------------------------------------------------------------
 
 import { COUNTER, COUNTERS, STATUS } from './constants.js';
+import { dateTimeFormat } from './dateFormat.js';
 
 // How far a step is along the delivery: a later, "lower" email (a shipping
 // confirmation delivered late) never takes a parcel backwards.
@@ -29,7 +30,7 @@ const emptyCounters = () => Object.fromEntries(COUNTERS.map((key) => [key, 0]));
  */
 export function dayKey(date, timezone) {
   const format = (timeZone) =>
-    new Intl.DateTimeFormat('en-CA', {
+    dateTimeFormat('en-CA', {
       timeZone,
       year: 'numeric',
       month: '2-digit',
